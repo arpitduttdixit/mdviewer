@@ -1,0 +1,50 @@
+* { box-sizing: border-box; }
+:root { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color: #29352e; background: #fafaf7; }
+body { margin: 0; min-height: 100vh; display: flex; flex-direction: column; }
+[hidden] { display: none !important; }
+button, a { -webkit-tap-highlight-color: transparent; }
+button { font: inherit; cursor: pointer; }
+button:focus-visible, a:focus-visible { outline: 3px solid #83aa8d; outline-offset: 5px; }
+header { height: 90px; margin: 0 5%; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid #e6e8e0; gap: 16px; }
+.brand { display: flex; align-items: center; gap: 12px; font-size: 15px; font-weight: 600; text-decoration: none; color: inherit; }
+.mark { border: 1.5px solid #435c4a; border-radius: 4px; padding: 2px 5px; font-size: 15px; letter-spacing: -2px; }
+.mark span { margin-left: 3px; }
+#open { background: #304e3b; color: white; border: 0; border-radius: 6px; padding: 11px 17px; font-size: 13px; }
+#open span { margin-left: 18px; }
+#open:hover { background: #42664f; }
+main { flex: 1; width: 100%; }
+#welcome { max-width: 560px; margin: 94px auto 50px; text-align: center; padding: 0 24px; }
+.eyebrow { font-size: 10px; font-weight: 600; letter-spacing: 2px; color: #70816f; }
+h1 { font-family: Georgia, serif; font-size: clamp(38px, 5vw, 52px); line-height: 1.15; font-weight: 400; letter-spacing: -1.7px; margin: 23px 0 18px; }
+.intro { font-size: 15px; color: #858a80; margin-bottom: 37px; }
+#dropzone { display: flex; align-items: center; flex-direction: column; width: 100%; padding: 35px 20px 27px; border: 1px dashed #b9c4b3; border-radius: 10px; color: #50684e; background: #f3f5ed; }
+#dropzone:hover { border-color: #50684e; background: #eef2e6; }
+#dropzone svg { margin-bottom: 22px; }
+#dropzone strong { font-size: 14px; font-weight: 500; margin-bottom: 9px; }
+#dropzone > span { font-size: 13px; color: #858c7f; }
+#dropzone u { text-underline-offset: 3px; color: #50684e; }
+#dropzone small { color: #92998c; font-size: 10px; margin-top: 24px; letter-spacing: .4px; }
+.privacy { font-size: 11px; color: #8b9185; margin-top: 22px; }
+.privacy span { margin-right: 5px; }
+footer { text-align: center; font-size: 9px; letter-spacing: 1.7px; color: #a1a597; padding: 25px; }
+#status { text-align: center; color: #9b422f; font-size: 14px; margin: 20px; }
+#status:empty { display: none; }
+#reader { max-width: 800px; margin: 30px auto 60px; padding: 0 26px; }
+.filebar { display: flex; align-items: center; justify-content: space-between; gap: 15px; border-bottom: 1px solid #e6e8e0; padding-bottom: 16px; color: #7c8678; font-size: 12px; }
+#filename { overflow-wrap: anywhere; }
+#close { background: transparent; border: 0; color: #65775f; padding: 6px; flex-shrink: 0; }
+#close span { margin-left: 10px; }
+article { line-height: 1.8; overflow-wrap: anywhere; color: #354035; outline: none; padding-top: 16px; }
+article h1, article h2, article h3, article h4 { line-height: 1.3; color: #283e2f; margin: 1.5em 0 .6em; }
+article h1 { font-size: 36px; letter-spacing: -.8px; }
+article h2 { font-size: 26px; }
+article a { color: #427250; text-underline-offset: 3px; }
+article pre { background: #eef0e9; border-radius: 6px; padding: 18px; overflow-x: auto; }
+article code { font-family: ui-monospace, monospace; font-size: .88em; background: #eef0e9; padding: .15em .3em; border-radius: 3px; }
+article pre code { padding: 0; }
+article blockquote { margin-left: 0; border-left: 3px solid #afbea4; padding-left: 22px; color: #6d7968; }
+article table { display: block; overflow-x: auto; border-collapse: collapse; }
+article td, article th { border: 1px solid #d9ded2; padding: 8px 14px; text-align: left; }
+article hr { border: 0; border-top: 1px solid #d9ded2; margin: 30px 0; }
+#overlay { position: fixed; inset: 12px; z-index: 10; display: grid; place-items: center; background: #eef3eaf5; border: 2px dashed #638158; border-radius: 12px; font-size: 28px; color: #36523b; pointer-events: none; }
+@media (max-width: 600px) { header { height: 75px; } #welcome { margin-top: 65px; } .brand { font-size: 13px; gap: 8px; } #open { padding: 10px 12px; } #open span { margin-left: 8px; } }
